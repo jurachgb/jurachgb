@@ -1,4 +1,4 @@
-![Apresentação](https://github.com/jurachgb/jurachgb/blob/main/github-neon-wave-banner-custom.gif)
+![Apresentação](https://github.com/jurachgb/jurachgb/blob/main/github-banner-personalizado.gif)
 
 # 👋 Olá! Eu sou o Gustavo
 
